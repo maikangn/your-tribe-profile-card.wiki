@@ -11,6 +11,8 @@ selecteert <p> HTML element met class="beschrijving"
 
 # 3. CSS properties
 
-### * border-bottom-left-radius: de vorm kunnen veranderen linksonderaan in de hoek van een element
-### * letter-spacing: extra ruimte toevoegen tussen letters
+### * border-bottom-left-radius:
+ de vorm kunnen veranderen linksonderaan in de hoek van een element
+### * letter-spacing:
+ extra ruimte toevoegen tussen letters
 
