@@ -7,7 +7,7 @@
 * ### h1 { }: 
 selecteert eerste header tag, wordt meestal gebruikt als titel
 * ### p.beschrijving{}:
-selecteert </p> HTML element met class="beschrijving"
+selecteert p HTML element met class="beschrijving"
 
 # 3. CSS properties
 
