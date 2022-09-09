@@ -1,4 +1,4 @@
-Welkom bij de your-tribe-profile-card wiki!
+Welkom bij de your-tribe-profile-card wiki! ✨
 
 Inhoud:
 
