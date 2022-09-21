@@ -1,4 +1,5 @@
-Welkom bij de your-tribe-profile-card wiki! ✨
+Welkom bij mijn visitekaartje wiki! ✨ 
+Het is gebouwd in HTML en CSS. Op mijn visitekaartje is persoonlijke informatie over mijzelf te vinden en in de folder tabs bevindt zich nog meer informatie zoals mijn studiekeuze en mijn hobby's.
 
 Inhoud:
 
